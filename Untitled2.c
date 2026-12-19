@@ -1,16 +1,16 @@
-#include<stdio.h> system "'chcp 65001>nul");
+#include<stdio.h>
   int main()
 {
-    printf("======学生信息管理系统=======\n");
- printf ("1.录入信息\n");
- printf ("2.显示所有信息\n");
- printf ("3.按学号查找\n");
- printf ("4.按学号修改\n");
- printf ("5.按学号删除\n");
- printf ("6.成绩排序\n");
- printf ("7.成绩统计\n");
- printf ("8.保存数据\n");
- printf ("0.退出\n");
+    printf("======瀛︾敓淇℃伅绠＄悊绯荤粺=======\n");
+ printf ("1.褰曞叆淇℃伅\n");
+ printf ("2.鏄剧ず鎵�鏈変俊鎭痋n");
+ printf ("3.鎸夊鍙锋煡鎵綷n");
+ printf ("4.鎸夊鍙蜂慨鏀筡n");
+ printf ("5.鎸夊鍙峰垹闄n");
+ printf ("6.鎴愮哗鎺掑簭\n");
+ printf ("7.鎴愮哗缁熻\n");
+ printf ("8.淇濆瓨鏁版嵁\n");
+ printf ("0.閫�鍑篭n");
  printf ("=============================");
  return 0;
 }
